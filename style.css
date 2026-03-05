@@ -1,0 +1,22 @@
+h1{
+    text-align: center;
+    text-decoration: wavy;
+    font-size: 1.1rem;
+    font-family: sans-serif;
+
+}
+
+.filters{
+    padding: 20px;
+    
+}
+select{
+    appearance: none;
+    background-color: aliceblue;
+    padding: 5px;
+    height: auto;
+    width: auto;
+    border-radius: 15px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);;
+
+}
