@@ -51,11 +51,14 @@ select{
 .product-card:hover{
     transform: translateY(-8px);
     box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transform: scale(1.05);
 }
+
 
 .product-card img{
     width: 100%;
     border-radius: 8px;
+    transition: transform 0.4s;
 }
 
 .price{
@@ -87,4 +90,33 @@ button:hover{
     padding: 20px;
     border-left: 1px solid #ddd;
 
+}
+
+@media (max-width:768px){
+.cart-sidebar {
+    display:none;
+}
+.product-grid{
+    padding: 20px;
+}
+}
+
+@media (prefer-color-scheme: dark){
+    body{
+        background: black;
+        color: white;
+    }
+    .product-card{
+        background: #1e1e1e;
+    }
+}
+
+@media print{
+    .cart-sidebar{
+        display: none;
+    }
+    body{
+        background: white;
+        color: black;
+    }
 }
